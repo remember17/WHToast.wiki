@@ -1,3 +1,3 @@
 Welcome to the WHToast wiki!
 
-# Just for test Wiki
+# Just test Wiki
